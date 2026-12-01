@@ -125,7 +125,7 @@
         "claim_text_strong_accented": false,
         "custom_class_names": "",
         "button_text": "Let’s get started",
-        "button_url": "shopify://pages/careers",
+        "button_url": "shopify://pages/careers-2",
         "button_style": "primary",
         "button_size": "small",
         "button_new_window": false,
@@ -313,7 +313,6 @@
             "text_strong_accented": false,
             "claim_text": "",
             "claim_text_size": "copy-m",
-            "claim_highlighted": false,
             "claim_text_no_decal": false,
             "claim_text_strong_accented": false
           }
@@ -331,7 +330,6 @@
             "text_strong_accented": false,
             "claim_text": "",
             "claim_text_size": "copy-m",
-            "claim_highlighted": false,
             "claim_text_no_decal": false,
             "claim_text_strong_accented": false
           }
@@ -349,7 +347,6 @@
             "text_strong_accented": false,
             "claim_text": "",
             "claim_text_size": "copy-m",
-            "claim_highlighted": false,
             "claim_text_no_decal": false,
             "claim_text_strong_accented": false
           }
@@ -409,7 +406,6 @@
             "text_strong_accented": false,
             "claim_text": "<p><strong>Up to 10% discount available</strong></p>",
             "claim_text_size": "copy-m",
-            "claim_highlighted": true,
             "claim_text_no_decal": false,
             "claim_text_strong_accented": false
           }
@@ -427,7 +423,6 @@
             "text_strong_accented": false,
             "claim_text": "<p><strong>From £49/month available </strong></p>",
             "claim_text_size": "copy-m",
-            "claim_highlighted": true,
             "claim_text_no_decal": false,
             "claim_text_strong_accented": false
           }
@@ -445,7 +440,6 @@
             "text_strong_accented": false,
             "claim_text": "<p><a href=\"/pages/about-us\" target=\"_blank\" title=\"About Us\"><strong>Terms and conditions </strong></a><strong>apply</strong></p>",
             "claim_text_size": "copy-m",
-            "claim_highlighted": false,
             "claim_text_no_decal": false,
             "claim_text_strong_accented": false
           }
@@ -506,7 +500,6 @@
             "text_strong_accented": false,
             "claim_text": "",
             "claim_text_size": "copy-m",
-            "claim_highlighted": false,
             "claim_text_no_decal": false,
             "claim_text_strong_accented": false
           }
@@ -525,7 +518,6 @@
             "text_strong_accented": false,
             "claim_text": "",
             "claim_text_size": "copy-m",
-            "claim_highlighted": false,
             "claim_text_no_decal": false,
             "claim_text_strong_accented": false
           }
@@ -544,7 +536,6 @@
             "text_strong_accented": false,
             "claim_text": "",
             "claim_text_size": "copy-m",
-            "claim_highlighted": false,
             "claim_text_no_decal": false,
             "claim_text_strong_accented": false
           }
@@ -563,7 +554,6 @@
             "text_strong_accented": false,
             "claim_text": "",
             "claim_text_size": "copy-m",
-            "claim_highlighted": false,
             "claim_text_no_decal": false,
             "claim_text_strong_accented": false
           }
@@ -624,7 +614,6 @@
             "text_strong_accented": false,
             "claim_text": "",
             "claim_text_size": "copy-m",
-            "claim_highlighted": false,
             "claim_text_no_decal": false,
             "claim_text_strong_accented": false
           }
@@ -642,7 +631,6 @@
             "text_strong_accented": false,
             "claim_text": "",
             "claim_text_size": "copy-m",
-            "claim_highlighted": false,
             "claim_text_no_decal": false,
             "claim_text_strong_accented": false
           }
@@ -660,7 +648,6 @@
             "text_strong_accented": false,
             "claim_text": "",
             "claim_text_size": "copy-m",
-            "claim_highlighted": false,
             "claim_text_no_decal": false,
             "claim_text_strong_accented": false
           }
@@ -678,7 +665,6 @@
             "text_strong_accented": false,
             "claim_text": "",
             "claim_text_size": "copy-m",
-            "claim_highlighted": false,
             "claim_text_no_decal": false,
             "claim_text_strong_accented": false
           }
@@ -739,7 +725,6 @@
             "text_strong_accented": false,
             "claim_text": "",
             "claim_text_size": "copy-m",
-            "claim_highlighted": false,
             "claim_text_no_decal": false,
             "claim_text_strong_accented": false
           }
@@ -757,7 +742,6 @@
             "text_strong_accented": false,
             "claim_text": "",
             "claim_text_size": "copy-m",
-            "claim_highlighted": false,
             "claim_text_no_decal": false,
             "claim_text_strong_accented": false
           }
@@ -775,7 +759,6 @@
             "text_strong_accented": false,
             "claim_text": "",
             "claim_text_size": "copy-m",
-            "claim_highlighted": false,
             "claim_text_no_decal": false,
             "claim_text_strong_accented": false
           }
@@ -1142,9 +1125,6 @@
       "type": "v2_video",
       "name": "t:lesections.v2_video.presets.name",
       "settings": {
-        "enable_video_looping": false,
-        "video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
-        "description": "",
         "custom_class_names": "",
         "bkgr_color": "light-blue",
         "decal_top": false,
